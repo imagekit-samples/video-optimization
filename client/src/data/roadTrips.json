@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Trans-Siberian Highway, Russia",
+    "location": "Moscow to Vladivostok",
+    "distance": "11,000 km",
+    "duration": "14-21 days",
+    "mediaType": "video",
+    "mediaUrl": "driving-trip.mp4",
+    "description": "The Ultimate Cross-Continental Journey",
+    "content": "Spanning the entire width of Russia, the Trans-Siberian Highway is one of the world's longest and most challenging road trips. This epic journey takes you through diverse landscapes—from the bustling streets of Moscow through endless taiga forests, across the mighty Ural Mountains, and all the way to the Pacific coast of Vladivostok.\n\nThe route offers a unique glimpse into Russian culture, passing through historic cities like Kazan, Yekaterinburg, and Irkutsk. You'll witness the raw beauty of Lake Baikal, the world's deepest lake, and experience the vastness of Siberia's wilderness. This is not just a road trip—it's an expedition through time zones, climates, and cultures.",
+    "tags": ["Adventure", "Culture", "Wilderness", "History"]
+  },
+  {
+    "id": 2,
+    "title": "Pacific Coast Highway, California, USA",
+    "location": "San Francisco to San Diego",
+    "distance": "1,055 km",
+    "duration": "5-7 days",
+    "mediaType": "image",
+    "mediaUrl": "/webinar-content/video-optimization/image4.jpg",
+    "description": "California's Iconic Coastal Drive",
+    "content": "The Pacific Coast Highway (PCH), officially known as California State Route 1, is arguably America's most scenic drive. Hugging the rugged California coastline, this legendary route offers breathtaking views of the Pacific Ocean, dramatic cliffs, pristine beaches, and charming coastal towns.\n\nFrom the iconic Golden Gate Bridge in San Francisco to the sun-drenched shores of San Diego, the PCH passes through Big Sur's majestic wilderness, the artistic community of Carmel-by-the-Sea, the famous Hearst Castle, and the vibrant beach towns of Santa Barbara and Malibu. Each curve in the road reveals a new postcard-perfect vista.",
+    "tags": ["Scenic", "Coastal", "Beach", "Wine Country"]
+  },
+  {
+    "id": 3,
+    "title": "Great Ocean Road, Victoria, Australia",
+    "location": "Torquay to Allansford",
+    "distance": "243 km",
+    "duration": "2-3 days",
+    "mediaType": "image",
+    "mediaUrl": "/webinar-content/video-optimization/image1.jpg",
+    "description": "Australia's Spectacular Coastal Wonder",
+    "content": "Built by returned soldiers between 1919 and 1932, the Great Ocean Road is both a memorial and one of the world's most scenic coastal drives. This engineering marvel winds along Victoria's dramatic southeastern coastline, offering stunning views of the Southern Ocean and some of Australia's most iconic natural landmarks.\n\nThe highlight of the journey is the Twelve Apostles—massive limestone stacks rising from the ocean. Along the way, discover surf beaches at Bells Beach and Lorne, rainforest walks in the Otways, and charming seaside towns. Keep an eye out for koalas, kangaroos, and native birds in their natural habitat.",
+    "tags": ["Coastal", "Wildlife", "Surfing", "Nature"]
+  },
+  {
+    "id": 4,
+    "title": "Ring Road (Route 1), Iceland",
+    "location": "Complete Island Circuit",
+    "distance": "1,332 km",
+    "duration": "7-10 days",
+    "mediaType": "image",
+    "mediaUrl": "/webinar-content/video-optimization/image3.jpg",
+    "description": "Iceland's Circle of Fire and Ice",
+    "content": "Iceland's Ring Road is a journey through one of the planet's most otherworldly landscapes. This circular route around the island nation takes you past massive glaciers, active volcanoes, thundering waterfalls, black sand beaches, and steaming geothermal areas—all while offering chances to witness the magical Northern Lights in winter.\n\nExperience the raw power of nature at Dettifoss waterfall, soak in natural hot springs, explore ice caves beneath Vatnajökull glacier, and walk on black sand beaches at Vik. The constantly changing weather and dramatic landscapes make every moment of this journey unforgettable. This is driving through a living geology textbook.",
+    "tags": ["Volcanic", "Glaciers", "Waterfalls", "Northern Lights"]
+  },
+  {
+    "id": 5,
+    "title": "Route 66, United States",
+    "location": "Chicago to Santa Monica",
+    "distance": "3,945 km",
+    "duration": "10-14 days",
+    "mediaType": "image",
+    "mediaUrl": "/webinar-content/video-optimization/image2.jpg",
+    "description": "America's Historic Mother Road",
+    "content": "Route 66, known as the 'Mother Road,' is perhaps America's most famous highway. This historic route takes you through the heart of America, from the bustling streets of Chicago to the sunny beaches of Santa Monica. Along the way, you'll experience classic Americana at its finest—neon signs, vintage diners, quirky roadside attractions, and friendly small towns.\n\nThe route passes through eight states and offers a glimpse into American history and culture. From the Grand Canyon to the Painted Desert, from vintage motels to classic car shows, Route 66 is a journey through time as much as it is through space.",
+    "tags": ["Historic", "Americana", "Desert", "Culture"]
+  }
+]
