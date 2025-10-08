@@ -36,13 +36,13 @@ ABS dynamically changes the video quality based on the player size and network c
 ## 7. Autoplay vs. User Interaction
 If business allows, using a **thumbnail** and waiting for **user interaction** consumes significantly lesser bandwidth.
 
-# 8. Lazy Loading
+## 8. Lazy Loading
 * For autoplay videos, this defers loading until the user scrolls near it. An aggressive strategy can defer even the player script until user interaction.
 
-### C. Control Preload
+## 9. Control Preload
 * Limit how many seconds of video are buffered ahead to reduce unnecessary data download. This is controlled by HLS player settings or the HTML `preload` attribute.
 
-### D. Pause Videos
+## 10. Pause Videos
 * Ensure the video **pauses** when scrolled out of view. If a video continues playing off-screen, it continues downloading data unnecessarily.
 
 ---
